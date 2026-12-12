@@ -6,30 +6,30 @@
 class Naijacloud < Formula
   desc "Deploy and manage NaijaCloud hosting from the terminal, and over MCP"
   homepage "https://naijacloud.com"
-  version "1.14.0"
+  version "1.15.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/naijacloud/nc-cli/releases/download/v1.14.0/naijacloud_1.14.0_darwin_arm64.tar.gz"
-      sha256 "6ca0695412e698ab22512af176ef7b773200dc858cadd750634fab437847079b"
+      url "https://github.com/naijacloud/nc-cli/releases/download/v1.15.0/naijacloud_1.15.0_darwin_arm64.tar.gz"
+      sha256 "32aa618112439ec9a57e1d28434e1e325d8a2f74df789c8c1cfb3195c153067d"
     end
 
     on_intel do
-      url "https://github.com/naijacloud/nc-cli/releases/download/v1.14.0/naijacloud_1.14.0_darwin_amd64.tar.gz"
-      sha256 "92a0c67e6e79cf6e70437c0cf282da1f5d51e29633a6c9749d24fdea68356d5b"
+      url "https://github.com/naijacloud/nc-cli/releases/download/v1.15.0/naijacloud_1.15.0_darwin_amd64.tar.gz"
+      sha256 "0ef647ee5ce0db8738908377aaa246963bb977a310037b55aa01150bc04eab88"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/naijacloud/nc-cli/releases/download/v1.14.0/naijacloud_1.14.0_linux_arm64.tar.gz"
-      sha256 "76dc231eda66f72426da14e7eb6e89f76a7656ceb490fbf133f5b29dc9e6a38f"
+      url "https://github.com/naijacloud/nc-cli/releases/download/v1.15.0/naijacloud_1.15.0_linux_arm64.tar.gz"
+      sha256 "64d975d1890ac783cbdde95624e8f8ab7c7d72511315e8a00bfb672ab18148a1"
     end
 
     on_intel do
-      url "https://github.com/naijacloud/nc-cli/releases/download/v1.14.0/naijacloud_1.14.0_linux_amd64.tar.gz"
-      sha256 "f6c5135b5d02d543c828e2fb1896e9acbb7eac4f3774df831aa309e68870aecc"
+      url "https://github.com/naijacloud/nc-cli/releases/download/v1.15.0/naijacloud_1.15.0_linux_amd64.tar.gz"
+      sha256 "d084138cf0d64b0fb917204fc2b0708c9bb7ea329af6cfafadcd4665cbda4344"
     end
   end
 
